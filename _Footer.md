@@ -1,4 +1,4 @@
 * # Tech Stack
- ##  UI - HTML,Bootstap,Javascript
-##   API Services -Node JS, ExpressJS
+ ##  UI - HTML 5,Bootstrap 4.3.1, JavaScript
+##   API Service -Node JS, ExpressJS
 ##   DataSource : Mock JSON
