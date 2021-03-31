@@ -3,4 +3,4 @@
 ###   API Service - Node JS, ExpressJS
 ###   DataSource - Mock JSON
 ###   Tools      - Vs Code, Postman
-###  Source control - Github
+###  SCM tool - Github
