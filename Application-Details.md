@@ -3,7 +3,7 @@
 ## GET    :  /getSectorDetails
 
 Summary
-Fronted Developed using Html Bootstrap Table.
-REST API developed using Node/ExpressJS
-ExpressJS Application-level middleware ,Error-handling middleware used
-Fetch API used to make HTTP requests
+1. Fronted Developed using Html Bootstrap Table.
+2. REST API developed using Node/ExpressJS
+3. ExpressJS Application-level middleware ,Error-handling middleware used
+4. Fetch API used to make HTTP requests
